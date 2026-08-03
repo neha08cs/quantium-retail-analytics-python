@@ -1,0 +1,34 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE folders
+.vscode/
+.idea/
+
+# Raw and processed data
+data/raw/
+data/processed/
+*.xlsx
+*.csv
+
+# Official templates and solutions
+InsideSherpa_Task*
+Task 3 - presentation guide_BRAND.pptx
+
+# Temporary exports
+*.html
+*.log
+*.tmp
+~$*
